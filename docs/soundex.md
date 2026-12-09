@@ -11,9 +11,9 @@ The Soundex class provides a phonetic hash code for Portuguese words, similar to
 ```php
 use ByJG\WordProcess\Portuguese\Soundex;
 
-echo Soundex::process('brasília'); // Output: B625
-echo Soundex::process('brazilia'); // Output: B625
-echo Soundex::process('brasil');   // Output: B625
+echo Soundex::process('brasília'); // Output: B624
+echo Soundex::process('brazilia'); // Output: B624
+echo Soundex::process('brasil');   // Output: B624
 ```
 
 All three variations produce the same Soundex code, making them easily groupable as phonetically similar words.
