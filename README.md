@@ -34,7 +34,7 @@ busque pela chave:
 ```php
 (new Metaphone())->convert('brasília');   // BRAZILIA
 (new Metaphone())->convert('brazilia');   // BRAZILIA
-Soundex::process('brasil');               // B625
+Soundex::process('brasil');               // B624
 ```
 
 Também inclui um stemmer, para buscar "correndo" e "corrida" pela mesma raiz.
@@ -57,9 +57,9 @@ echo $metaphone->convert('brazilia'); // Output: BRAZILIA
 ```php
 use ByJG\WordProcess\Portuguese\Soundex;
 
-echo Soundex::process('brasília'); // Output: B625
-echo Soundex::process('brazilia'); // Output: B625
-echo Soundex::process('brasil');   // Output: B625
+echo Soundex::process('brasília'); // Output: B624
+echo Soundex::process('brazilia'); // Output: B624
+echo Soundex::process('brasil');   // Output: B624
 ```
 
 [More details](docs/soundex.md)

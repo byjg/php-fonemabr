@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Requirements
 
-- PHP 8.3 or higher
+- PHP 8.3 to 8.6
 
 ## Installing via Composer
 
@@ -30,5 +30,5 @@ $metaphone = new Metaphone();
 echo $metaphone->convert('brasília'); // Output: BRAZILIA
 
 // Use Soundex static method
-echo Soundex::process('brasília'); // Output: B625
+echo Soundex::process('brasília'); // Output: B624
 ```
